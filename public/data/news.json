@@ -1,6 +1,50 @@
 {
-  "lastUpdated": "2026-12-06T02:56:17.519Z",
+  "lastUpdated": "2026-12-06T08:50:17.969Z",
   "news": [
+    {
+      "id": "https://www.digitaltrends.com/?p=6031272",
+      "title": "Nvidia, look away. Intel just launched a Super GPU before you did",
+      "summary": "Intel has launched its first graphics card carrying the Super branding, beating Nvidia to the punch with a new workstation GPU designed for local AI workloads. The Intel Arc Pro B65 Super builds on the existing Arc Pro B65, retaining its 32GB of video memory while offering higher clock speeds and a considerably larger power budget. The new GPU is based on Intel's Battlemage architecture and is aimed at workstation users running AI inference locally. Rather than introducing a completely new GPU design, Intel has increased the operating limits of its existing hardware to deliver better performance. The Arc Pro B65 Super retains 20 Xe2 cores, 32GB of GDDR6 memory on a 256-bit bus, and maximum memory bandwidth of 608GB/s. Its maximum GPU clock speed, however, has increased from 2.4GHz to 2.75GHz, a 14.6% jump.",
+      "source": "Digital Trends",
+      "sourceUrl": "https://www.digitaltrends.com/computing/nvidia-look-away-intel-just-launched-a-super-gpu-before-you-did/",
+      "category": "Tech",
+      "date": "2026-12-06T06:32:00.000Z",
+      "hot": false,
+      "officialUrl": "https://www.digitaltrends.com"
+    },
+    {
+      "id": "108563237",
+      "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+      "summary": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+      "source": "CNBC Tech",
+      "sourceUrl": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+      "category": "Business",
+      "date": "2026-12-06T06:00:01.000Z",
+      "hot": false,
+      "officialUrl": "https://www.cnbc.com"
+    },
+    {
+      "id": "https://www.digitaltrends.com/?p=6031262",
+      "title": "Think AI isn’t funny? Researchers are teaching it how to land a punchline",
+      "summary": "An AI that's learning to understand jokes Think artificial intelligence has no sense of humour? Researchers have developed a new way to teach machines what makes a joke funny, and their approach has helped an AI model outperform non-expert humans at picking the better cartoon caption. The research team, led by scientists from Ko&ccedil; University in Turkey, worked with Bob Mankoff, a cartoonist and former cartoon editor of The New Yorker, to teach AI models how to interpret visual humour. Instead of simply asking machines to identify the funniest caption, the researchers trained them to understand the unexpected connections and wordplay that make a joke work. The best-performing model correctly predicted which of two competing cartoon captions readers preferred 76.1% of the time.",
+      "source": "Digital Trends",
+      "sourceUrl": "https://www.digitaltrends.com/cool-tech/think-ai-isnt-funny-researchers-are-teaching-it-how-to-land-a-punchline/",
+      "category": "Tech",
+      "date": "2026-12-06T05:00:00.000Z",
+      "hot": false,
+      "officialUrl": "https://www.digitaltrends.com"
+    },
+    {
+      "id": "https://www.digitaltrends.com/?p=6031254",
+      "title": "Science says higher blood pressure is linked to faster aging. Your wearable might just come in handy",
+      "summary": "Your smartwatch might be doing more than counting steps and reminding you to stand up. A new study suggests that keeping track of one particular blood pressure number, systolic blood pressure, could offer clues about a process happening much deeper inside your body: biological aging. Researchers have found an association between consistently higher systolic blood pressure and faster epigenetic aging, a measure of how old the body appears to be at a molecular level. The findings do not prove that high blood pressure causes faster aging, but they offer another reason to pay attention to the upper number in a blood pressure reading. Published in the journal Aging on November 27, the study analysed health data from 229 Japanese adults who underwent annual examinations between 2014 and 2016. Researchers compared their blood pressure readings with five DNA-based markers of biological aging.",
+      "source": "Digital Trends",
+      "sourceUrl": "https://www.digitaltrends.com/wearables/science-says-higher-blood-pressure-is-linked-to-faster-aging-your-wearable-might-just-come-in-handy/",
+      "category": "Tech",
+      "date": "2026-12-06T03:03:24.000Z",
+      "hot": false,
+      "officialUrl": "https://www.digitaltrends.com"
+    },
     {
       "id": "https://www.investing.com/news/stock-market-news/chinas-leading-fund-managers-diversify-beyond-ai-after-sharp-tech-selloff-5069377",
       "title": "China’s leading fund managers diversify beyond AI after sharp tech selloff",
@@ -98,7 +142,24 @@
       "category": "Industry",
       "date": "2026-12-05T19:49:32.000Z",
       "hot": false,
-      "officialUrl": "https://www.theverge.com"
+      "officialUrl": "https://www.theverge.com",
+      "relatedCoverage": [
+        {
+          "source": "Digital Trends",
+          "url": "https://www.digitaltrends.com/computing/openai-and-anthropic-stop-sharing-cryptography-research-after-discovering-weaknesses-in-internet-security/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.digitaltrends.com/?p=6031239",
+      "title": "YoAgain is a gloriously dumb app reminding us what the internet used to be about",
+      "summary": "As tech companies race to get us talking to AI assistants, chatbots, and increasingly human-like digital companions, an app with a remarkably simple proposition makes a case for something we may have forgotten: talking to actual people, even if all you have to say is \"yo.\" Meet YoAgain, a reboot of the wonderfully pointless messaging app Yo. Its entire purpose is to let you send a single-word notification to a friend: no lengthy conversations, no AI-generated replies, no elaborate features designed to keep you scrolling. You add someone, tap their name, and send them a \"yo\". They can send one right back. It sounds almost absurdly basic.",
+      "source": "Digital Trends",
+      "sourceUrl": "https://www.digitaltrends.com/social-media/in-a-world-of-ai-bros-yoagain-is-here-to-remind-us-that-sometimes-all-you-need-is-a-yo/",
+      "category": "Tech",
+      "date": "2026-12-05T18:53:10.000Z",
+      "hot": false,
+      "officialUrl": "https://www.digitaltrends.com"
     },
     {
       "id": "https://techcrunch.com/?p=3195729",
@@ -132,6 +193,17 @@
       "date": "2026-12-05T18:17:44.000Z",
       "hot": false,
       "officialUrl": "https://www.investing.com"
+    },
+    {
+      "id": "https://www.digitaltrends.com/?p=6031234",
+      "title": "Copilot can now build that app idea you’ve been sitting on, but there’s a catch",
+      "summary": "Plenty of us have a small app idea that never gets built because coding feels like a hurdle. Microsoft now wants to fix that on Windows PCs. The company has started offering Copilot Code as a preview for Windows Insider testers across the US and Canada, so you can describe a tool in plain language and watch Copilot build it on your PC. The catch is who gets in, because you need Insider access, a personal Microsoft account, and a paid plan. Microsoft You need Windows Insider status in the US or Canada, and the Copilot app needs a personal Microsoft account rather than a work login. The account needs a paid Premium or Pro tier of Microsoft 365, and Premium costs $19.99 per month in the US.",
+      "source": "Digital Trends",
+      "sourceUrl": "https://www.digitaltrends.com/computing/copilot-can-now-build-that-app-idea-youve-been-sitting-on-but-theres-a-catch/",
+      "category": "Tech",
+      "date": "2026-12-05T18:05:57.000Z",
+      "hot": false,
+      "officialUrl": "https://www.digitaltrends.com"
     },
     {
       "id": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
@@ -202,24 +274,13 @@
     {
       "id": "https://decrypt.co/?p=384639",
       "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-      "summary": "Predict·FinanceNvidia’s Market Cap end of 2026?<$4.00T88%YesNo$4.00-$4.50T9%YesNo$4.50-$5.00T3%YesNo$5.00-$5.50T0%YesNo$5.50-$6.00T0%YesNo+3 more outcomes+2 more outcomesView marketMarkets via Jupiter.",
+      "summary": "Predict·FinanceNvidia’s Market Cap end of 2026?<$4.00T87%YesNo$4.00-$4.50T9%YesNo$4.50-$5.00T3%YesNo$5.00-$5.50T0%YesNo$5.50-$6.00T0%YesNo+3 more outcomes+2 more outcomesView marketMarkets via Jupiter.",
       "source": "Decrypt AI",
       "sourceUrl": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
       "category": "Tech",
       "date": "2026-12-05T16:01:02.000Z",
       "hot": false,
       "officialUrl": "https://decrypt.co"
-    },
-    {
-      "id": "https://www.investing.com/news/stock-market-news/musk-says-large-ai-chip-rental-prices-are-rising-as-smallcluster-rates-fall-5069000",
-      "title": "Musk says large AI chip rental prices are rising as small-cluster rates fall",
-      "summary": "",
-      "source": "Investing.com",
-      "sourceUrl": "https://www.investing.com/news/stock-market-news/musk-says-large-ai-chip-rental-prices-are-rising-as-smallcluster-rates-fall-5069000",
-      "category": "Business",
-      "date": "2026-12-05T15:58:30.000Z",
-      "hot": false,
-      "officialUrl": "https://www.investing.com"
     },
     {
       "id": "108565204",
@@ -277,6 +338,17 @@
       "officialUrl": "https://www.cnbc.com"
     },
     {
+      "id": "https://www.digitaltrends.com/?p=6031207",
+      "title": "China is already using AI to break into top US agencies like CIA and FBI, says report",
+      "summary": "Some of America's most sensitive government agencies have suffered a series of cyberattacks involving an advanced AI hacking tool. US officials believe hackers affiliated with China are likely responsible, according to a December 4 investigation by The New York Times. The intrusions affected an unclassified intelligence analysis system used by the CIA, the FBI's National Crime Information Center, and the Department of Agriculture. The extent of the damage remains unclear, including whether the hackers managed to steal sensitive information. At the center of the investigation is ARTEX, an open-source AI framework released this summer by a Chinese engineer. Originally developed for cyberdefense, the software has since been repurposed by malicious actors.",
+      "source": "Digital Trends",
+      "sourceUrl": "https://www.digitaltrends.com/computing/china-linked-hackers-ai-cia-fbi-breaches/",
+      "category": "Tech",
+      "date": "2026-12-05T13:08:14.000Z",
+      "hot": false,
+      "officialUrl": "https://www.digitaltrends.com"
+    },
+    {
       "id": "6b12c774717f7b716797df93",
       "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
       "summary": "Even as chaotic vulnerability disclosures crop up more and more, this week’s whiplash of cryptography news felt particularly baffling. Confusion and fear (that turned out to be completely unnecessary) over Anthropic’s haphazard post-quantum encryption research rollout at the beginning of the week fused with rumors days later about separate findings related to AI-assisted research that could threaten current encryption. It’s all important stuff, and some of the findings have immediate practical implications, including a shift in guidance from the United States and other governments toward adopting post-quantum encryption schemes ASAP rather than over the next few years. But the scale of public awareness—and understandable panic—about the highly technical revelations was thanks in large part to prominent technologists offering brazen public speculation combined with rampant, deeply unhelpful vagueposting. AI-assisted analysis is helping to unearth more vulnerabilities that need patching in software as well as more avenues to potentially break components of long-standing classical encryption schemes. But with all of this converging as an unrelenting torrent of new information, it’s clear that ad hoc industry consortiums and hastily assembled expert groups are struggling to disseminate information in a productive way.",
@@ -286,6 +358,28 @@
       "date": "2026-12-05T13:00:00.000Z",
       "hot": false,
       "officialUrl": "https://www.wired.com"
+    },
+    {
+      "id": "https://www.digitaltrends.com/?p=6031191",
+      "title": "Android Auto finally gets YouTube, but it’s not quite what Google promised",
+      "summary": "Google is finally bringing the full YouTube experience to Android Auto, allowing users to watch videos directly on their car's infotainment dashboard. Google showed off the feature at I/O back in May. It has taken until December for the app to actually start appearing on car screens. YouTube previously had limited audio playback controls on Android Auto, but watching videos was a different story. Users had to rely on unofficial third-party apps or have a car running Android Automotive OS, also known as Google built-in. The latter has supported video apps for some time, though it is a separate platform from Android Auto.",
+      "source": "Digital Trends",
+      "sourceUrl": "https://www.digitaltrends.com/cars/android-auto-finally-gets-youtube-but-its-not-quite-what-google-promised/",
+      "category": "Tech",
+      "date": "2026-12-05T12:32:34.000Z",
+      "hot": false,
+      "officialUrl": "https://www.digitaltrends.com"
+    },
+    {
+      "id": "https://www.digitaltrends.com/?p=6031184",
+      "title": "Chrome and Firefox are scrambling to stay ahead of AI’s growing code-breaking capabilities",
+      "summary": "The tech industry has spent years preparing for a future in which quantum computers could undermine the cryptography that keeps the internet secure. Thanks to recent advances in AI-assisted cryptanalysis, some of that work has become more urgent. Google and Mozilla are accelerating their internet security overhaul following a warning from the US National Security Agency (NSA). The changes will affect how browsers determine whether a website can be trusted. Starting March 15, 2027, Chrome plans to stop trusting certificates that chain to certificate authorities using ECDSA P-256 keys. It's a widely used cryptographic algorithm that helps browsers verify the authenticity of websites.",
+      "source": "Digital Trends",
+      "sourceUrl": "https://www.digitaltrends.com/computing/chrome-firefox-ai-security-threats/",
+      "category": "Tech",
+      "date": "2026-12-05T12:25:25.000Z",
+      "hot": false,
+      "officialUrl": "https://www.digitaltrends.com"
     },
     {
       "id": "108562750",
@@ -332,6 +426,17 @@
       "officialUrl": "https://mashable.com"
     },
     {
+      "id": "https://www.digitaltrends.com/?p=6031158",
+      "title": "Android 18 just dropped early with Google finally going after your phone’s lag problem",
+      "summary": "Adroid 17 has barely reached most phones, and Google is already handing early Pixel testers the first Android 18 beta. The first beta is now available on supported Pixels, with new builds arriving roughly every two weeks instead of once a month. Unlike last year's Android 17 cycle, Google moved this first beta forward, announcing it on December 4. Most changes are under the hood for app developers, so don't expect a major visual overhaul yet. You should still notice smoother performance, tighter limits on background services, and a new Photo Picker option that turns HEIF photos into JPEGs when you share them, without touching the original. Android 18 Beta 1 is out!Over the past year, we've moved away from one big annual drop toward continuous improvements across quarterly updates.",
+      "source": "Digital Trends",
+      "sourceUrl": "https://www.digitaltrends.com/phones/android-18-just-dropped-early-and-google-is-finally-going-after-your-phones-lag-problem/",
+      "category": "Tech",
+      "date": "2026-12-05T07:11:45.000Z",
+      "hot": false,
+      "officialUrl": "https://www.digitaltrends.com"
+    },
+    {
       "id": "108561690",
       "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green t...",
       "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
@@ -343,6 +448,17 @@
       "officialUrl": "https://www.cnbc.com"
     },
     {
+      "id": "https://www.digitaltrends.com/?p=6031148",
+      "title": "YouTube just made mass-producing AI songs a whole lot less profitable, and real artists should be...",
+      "summary": "Making a song with AI takes only seconds, but getting paid for it on YouTube is about to get harder. On December 4, YouTube confirmed that fully AI-generated tracks will be excluded from music subscription payouts. In other words, part of what you pay for YouTube Music or Premium will no longer go to people uploading songs made entirely by AI. It's also changing recommendations on YouTube and YouTube Music so that low-quality AI tracks appear less often. In addition, an automated vocal likeness detection tool is starting to roll out for artists who opt in, letting them decide whether to request removal of an unauthorized AI imitation of their voice or leave it up. You should see more human-made songs in your recommendations.",
+      "source": "Digital Trends",
+      "sourceUrl": "https://www.digitaltrends.com/computing/youtube-just-made-mass-producing-ai-songs-a-whole-lot-less-profitable-and-real-artists-should-be-cheering/",
+      "category": "Tech",
+      "date": "2026-12-05T03:23:46.000Z",
+      "hot": false,
+      "officialUrl": "https://www.digitaltrends.com"
+    },
+    {
       "id": "000001a2-43eb-d844-afe7-73eb59530001",
       "title": "White House lawyers provided ‘guidance’ to Huang’s team ahead of Hill appearance",
       "summary": "White House deputy counsel told the Nvidia CEO’s attorneys that Trump would not assert privilege but urged him to be “thoughtful” in what he revealed.",
@@ -352,6 +468,17 @@
       "date": "2026-12-05T02:11:35.000Z",
       "hot": false,
       "officialUrl": "https://rss.politico.com"
+    },
+    {
+      "id": "https://www.digitaltrends.com/?p=6031135",
+      "title": "Apple’s latest AppleCare+ price changes bring good and bad news for Mac owners",
+      "summary": "Apple has revised the prices of AppleCare+ for several Macs in the US, and the changes are a little unusual. Depending on which Mac you own and how you choose to pay for coverage, you could end up paying more or actually saving some money. In fact, certain Macs now have a higher monthly subscription price but a cheaper upfront plan. As spotted by MacRumors, Apple has adjusted monthly, annual, and fixed-term coverage for select Mac models. The company raised AppleCare+ subscription prices back in July, and the latest changes bring the pricing of some older models in line with newer ones. Starting with the MacBook Neo, its monthly AppleCare+ plan has increased from $5.49 to $5.99.",
+      "source": "Digital Trends",
+      "sourceUrl": "https://www.digitaltrends.com/computing/apples-latest-applecare-price-changes-bring-good-and-bad-news-for-mac-owners/",
+      "category": "Tech",
+      "date": "2026-12-05T01:39:53.000Z",
+      "hot": false,
+      "officialUrl": "https://www.digitaltrends.com"
     },
     {
       "id": "https://techcrunch.com/?p=3195652",
@@ -407,6 +534,17 @@
       "date": "2026-12-05T00:05:51.000Z",
       "hot": false,
       "officialUrl": "https://mashable.com"
+    },
+    {
+      "id": "https://www.digitaltrends.com/?p=6031128",
+      "title": "Google Health’s December update lets you search for stats and customize your dashboard",
+      "summary": "The Google Health app is getting another update, and this one focuses on making it easier to organize and find your health data. Starting with the Today tab, Google is introducing a drag-and-drop editor, larger charts, and a search option for specific metrics. There are a few changes to the Gemini-powered Health Coach as well, particularly for people who travel frequently. Google Health replaced the Fitbit app in May, and has since received several updates, including two-way Apple Health syncing and improvements to workout tracking. The latest version, 5.14, is now rolling out on Android and iOS. For starters, Google Health will now ask new users a few questions during the initial setup to understand which health metrics they want to track.",
+      "source": "Digital Trends",
+      "sourceUrl": "https://www.digitaltrends.com/phones/google-health-5-14-metric-search-today-tab/",
+      "category": "Tech",
+      "date": "2026-12-05T00:02:27.000Z",
+      "hot": false,
+      "officialUrl": "https://www.digitaltrends.com"
     },
     {
       "id": "https://www.anthropic.com/news/joint-statement-cryptography",
@@ -614,7 +752,7 @@
     {
       "id": "https://decrypt.co/?p=384573",
       "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00065%YesNo↓ 35,00032%YesNo↓ 30,00019%YesNo↓ 25,00012%YesNo↓ 20,0007%YesNo+42 more outcomes+41 more outcomesView marketMarkets via Jupiter.",
+      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00058%YesNo↓ 35,00032%YesNo↓ 30,00018%YesNo↓ 25,0009%YesNo↓ 20,0006%YesNo+42 more outcomes+41 more outcomesView marketMarkets via Jupiter.",
       "source": "Decrypt AI",
       "sourceUrl": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
       "category": "Tech",
@@ -623,20 +761,9 @@
       "officialUrl": "https://decrypt.co"
     },
     {
-      "id": "108564738",
-      "title": "How cryptography guards what matters most: Visualization",
-      "summary": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
-      "source": "CNBC Tech",
-      "sourceUrl": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
-      "category": "Business",
-      "date": "2026-12-04T17:38:35.000Z",
-      "hot": false,
-      "officialUrl": "https://www.cnbc.com"
-    },
-    {
       "id": "https://decrypt.co/?p=384571",
       "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00065%YesNo↓ 35,00032%YesNo↓ 30,00019%YesNo↓ 25,00012%YesNo↓ 20,0007%YesNo+42 more outcomes+41 more outcomesView marketMarkets via Jupiter.",
+      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00058%YesNo↓ 35,00032%YesNo↓ 30,00018%YesNo↓ 25,0009%YesNo↓ 20,0006%YesNo+42 more outcomes+41 more outcomesView marketMarkets via Jupiter.",
       "source": "Decrypt AI",
       "sourceUrl": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
       "category": "Tech",
@@ -718,7 +845,7 @@
     {
       "id": "https://decrypt.co/?p=384551",
       "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-      "summary": "Predict·CryptoWhat price will Bitcoin hit November 30-December 6?↓ 40,00021%YesNo↑ 52,0003%YesNo↑ 54,0003%YesNo↑ 56,0002%YesNo↑ 58,0001%YesNo+23 more outcomes+22 more outcomesView marketMarkets via Jupiter.",
+      "summary": "Predict·CryptoWhat price will Bitcoin hit November 30-December 6?↓ 42,00040%YesNo↑ 46,00034%YesNo↓ 40,00013%YesNo↑ 48,0007%YesNo↓ 38,0005%YesNo+29 more outcomes+28 more outcomesView marketMarkets via Jupiter.",
       "source": "Decrypt AI",
       "sourceUrl": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
       "category": "Tech",
@@ -758,17 +885,6 @@
       "date": "2026-12-04T15:26:24.000Z",
       "hot": false,
       "officialUrl": "https://feeds.macrumors.com"
-    },
-    {
-      "id": "108564451",
-      "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
-      "summary": "Chips and neocloud stocks in the red as tech comes back under pressure.",
-      "source": "CNBC Tech",
-      "sourceUrl": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
-      "category": "Business",
-      "date": "2026-12-04T15:19:13.000Z",
-      "hot": false,
-      "officialUrl": "https://www.cnbc.com"
     },
     {
       "id": "https://www.macrumors.com/2026/12/04/apple-loses-early-appeal-in-apple-pay-fees-lawsuit/",
