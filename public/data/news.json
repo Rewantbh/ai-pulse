@@ -1,6 +1,83 @@
 {
-  "lastUpdated": "2026-12-20T19:32:21.087Z",
+  "lastUpdated": "2026-12-20T22:43:11.444Z",
   "news": [
+    {
+      "id": "108575218",
+      "title": "SpaceX aborts Starship test flight due to fuel leak",
+      "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+      "source": "CNBC Tech",
+      "sourceUrl": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+      "category": "Business",
+      "date": "2026-12-20T22:39:30.000Z",
+      "hot": false,
+      "officialUrl": "https://www.cnbc.com"
+    },
+    {
+      "id": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
+      "title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
+      "summary": "Apple quietly started tagging some edited photos, and you can check yours for free. The watermark isn't exclusive to images generated from scratch in Image Playground. It also goes onto real photos in your library if you edit them with any of those tools. Removing a photobomber from the background, for instance, can earn you a watermark. Ordinary edits like cropping or adjusting color won't add one. DenPhotos/Shutterstock SynthID comes from Google DeepMind, not Apple.",
+      "source": "Engadget AI",
+      "sourceUrl": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
+      "category": "Tools",
+      "date": "2026-12-20T22:00:00.000Z",
+      "hot": false,
+      "officialUrl": "https://www.engadget.com"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3201818",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "category": "Business",
+      "date": "2026-12-20T21:48:42.000Z",
+      "hot": false,
+      "officialUrl": "https://techcrunch.com"
+    },
+    {
+      "id": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+      "title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
+      "summary": "The list runs to roughly 100,000 entries and keeps growing. While the company is happy to correct plenty of misspellings, sometimes to a fault, it won't always finish certain words and phrases for you, even when you've typed most of them. At times, it'll even change one of your words entirely. You can still try to type the full word or phrase yourself, but don't expect your iPhone to lead you there. Apple has never publicly disclosed the list, which spans tens of thousands of words and phrases across multiple languages, but it has started to draw attention anyway. RixAiArt/Shutterstock It started with Derik Kauffman, the founder of tech startup Blacklight, which specializes in detecting errors in word-heavy scientific papers.",
+      "source": "Engadget AI",
+      "sourceUrl": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+      "category": "Tools",
+      "date": "2026-12-20T20:30:00.000Z",
+      "hot": false,
+      "officialUrl": "https://www.engadget.com"
+    },
+    {
+      "id": "108575213",
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "source": "CNBC Tech",
+      "sourceUrl": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "category": "Business",
+      "date": "2026-12-20T20:06:14.000Z",
+      "hot": false,
+      "officialUrl": "https://www.cnbc.com"
+    },
+    {
+      "id": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "summary": "",
+      "source": "Investing.com",
+      "sourceUrl": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+      "category": "Business",
+      "date": "2026-12-20T20:00:26.000Z",
+      "hot": false,
+      "officialUrl": "https://www.investing.com"
+    },
+    {
+      "id": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
+      "title": "5 signs you need to replace your home security camera",
+      "summary": "Blurry night vision and unpatched security holes are clear warnings that your home surveillance has become a liability. How often are you supposed to replace your security camera, though? A typical lifespan might be anywhere from five to 10 years, depending on your budget. It could also last much longer, or it might not last a year. There are warning signs, though. If your camera keeps dropping offline or the footage is too blurry to be practical, then it might be time to replace it.",
+      "source": "Engadget AI",
+      "sourceUrl": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
+      "category": "Tools",
+      "date": "2026-12-20T20:00:00.000Z",
+      "hot": false,
+      "officialUrl": "https://www.engadget.com"
+    },
     {
       "id": "108575217",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -13,26 +90,15 @@
       "officialUrl": "https://www.cnbc.com"
     },
     {
-      "id": "https://www.digitaltrends.com/?p=6036332",
-      "title": "Anthropic is limiting Claude for research, and Nvidia and Elon Musk aren’t happy",
-      "summary": "Anthropic wants Claude to help build safer AI, but it does not want everyone using its chatbot to have access to the same research capabilities. The company is introducing new restrictions that will prevent users from using future Claude Opus models for certain types of AI pre-training research. The move has sparked a backlash across the technology industry, with Nvidia CEO Jensen Huang and Elon Musk among those questioning the decision. The restrictions target research into training large language models, particularly techniques known as compute multipliers. These algorithms can significantly reduce the computing power needed to train an AI model. Anthropic says the technology could accelerate the development of increasingly powerful AI systems, potentially putting advanced capabilities within reach of actors it does not trust.",
-      "source": "Digital Trends",
-      "sourceUrl": "https://www.digitaltrends.com/computing/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/",
-      "category": "Tech",
-      "date": "2026-12-20T19:19:56.000Z",
+      "id": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+      "title": "3 cool AI features you can try on your Apple Watch",
+      "summary": "These AI features make the Apple Watch feel more like a companion. Another feature, Siri Recap, takes notes on your conversations throughout the day and creates summaries you can set to delete automatically. Apple has also tried to ease privacy concerns about a watch that may be listening much of the time, saying no recordings are created. Each feature needs a compatible iPhone. If you want to see how Apple Intelligence works on either watch, here are three AI features to try. mpohodzhay/Shutterstock Apple introduced Audio Intelligence in September and describes it as a class of Apple Intelligence features that use on-device and cloud AI models to detect sounds and identify music.",
+      "source": "Engadget AI",
+      "sourceUrl": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+      "category": "Tools",
+      "date": "2026-12-20T19:30:00.000Z",
       "hot": false,
-      "officialUrl": "https://www.digitaltrends.com"
-    },
-    {
-      "id": "108575213",
-      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-      "source": "CNBC Tech",
-      "sourceUrl": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-      "category": "Business",
-      "date": "2026-12-20T19:06:43.000Z",
-      "hot": false,
-      "officialUrl": "https://www.cnbc.com"
+      "officialUrl": "https://www.engadget.com"
     },
     {
       "id": "https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/",
@@ -90,28 +156,6 @@
       "officialUrl": "https://techcrunch.com"
     },
     {
-      "id": "https://www.engadget.com/2345102/gmail-alternatives-better-privacy-protections/",
-      "title": "11 Gmail alternatives with better privacy protections",
-      "summary": "You have lots of options if you want your email provider to respect your privacy. The messiest place to start deGoogling is also where you should begin: with email. Gmail was likely where you got hooked on Google's services; it's also the umbilical cord tying you to the company. After you migrate your email, finding alternatives for the rest — storage, search and video calling/chat — is relatively easy. We should point out from the start that deGoogled personal email isn't necessarily free. It's also rare to find a single service that covers all the online tools you might need.",
-      "source": "Engadget AI",
-      "sourceUrl": "https://www.engadget.com/2345102/gmail-alternatives-better-privacy-protections/",
-      "category": "Tools",
-      "date": "2026-12-20T17:15:00.000Z",
-      "hot": false,
-      "officialUrl": "https://www.engadget.com"
-    },
-    {
-      "id": "https://www.engadget.com/2345442/recent-gmail-features-every-android-user-should-know/",
-      "title": "5 recent Gmail features every Android user should know",
-      "summary": "There are some new capabilities worth checking out. Today, the Gmail Android application is powered by machine-learning features and offers robust inbox controls. Moreover, by incorporating Gemini into the app, Google has made the inbox experience in the Gmail app more cohesive and intelligent. If you haven't been paying attention to some of the interesting features Google has introduced to its Gmail Android app, you've been missing out on several additions that could meaningfully improve the way you use Gmail on your smartphone. Here are five recent and useful Gmail Android app features to get you started. tete_escape/Shutterstock Verification codes, also called one-time passwords, are part of the two-factor authentication (2FA) process, which is meant to strengthen your security.",
-      "source": "Engadget AI",
-      "sourceUrl": "https://www.engadget.com/2345442/recent-gmail-features-every-android-user-should-know/",
-      "category": "Tools",
-      "date": "2026-12-20T17:00:00.000Z",
-      "hot": false,
-      "officialUrl": "https://www.engadget.com"
-    },
-    {
       "id": "https://techcrunch.com/?p=3201327",
       "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
       "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
@@ -136,7 +180,7 @@
     {
       "id": "https://decrypt.co/?p=385402",
       "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00021%YesNo↑ 55,00019%YesNo↓ 35,0006%YesNo↑ 60,0005%YesNo↑ 65,0002%YesNo+48 more outcomes+47 more outcomesView marketMarkets via Jupiter.",
+      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00025%YesNo↑ 55,00014%YesNo↓ 35,0007%YesNo↑ 60,0004%YesNo↓ 30,0003%YesNo+48 more outcomes+47 more outcomesView marketMarkets via Jupiter.",
       "source": "Decrypt AI",
       "sourceUrl": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
       "category": "Tech",
@@ -156,17 +200,6 @@
       "officialUrl": "https://mashable.com"
     },
     {
-      "id": "https://www.investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012",
-      "title": "OpenAI faces harsher demands from lenders, FT reports",
-      "summary": "",
-      "source": "Investing.com",
-      "sourceUrl": "https://www.investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012",
-      "category": "Business",
-      "date": "2026-12-20T12:06:23.000Z",
-      "hot": false,
-      "officialUrl": "https://www.investing.com"
-    },
-    {
       "id": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "summary": "Via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of notable AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post, OpenAI scientist Dan Roberts said the company had made a \"millennial update\" to its online repository of mathematics results, claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s …",
@@ -176,28 +209,6 @@
       "date": "2026-12-20T11:59:15.000Z",
       "hot": false,
       "officialUrl": "https://www.theverge.com"
-    },
-    {
-      "id": "https://www.digitaltrends.com/?p=6036282",
-      "title": "Apple Health looks completely unchanged after iOS 27.3 for a frustrating reason you can’t fix",
-      "summary": "You installed iOS 27.3 expecting a redesigned Health app, but you may notice that it looks the same as before. Apple rolled it out on December 14 with a new Health app that comes with an Insights tab, a Longevity tab and Health Age. According to 9to5Mac, the redesign only works on iPhones that support Apple Intelligence. If your iPhone does not support Apple Intelligence, your Apple Health app will have the same old look even after you install iOS 27.3. Rachit Agarwal / Digital Trends The iOS 27.3 update has arrived for the iPhone 11 and newer models. However, not all of them support Apple Intelligence, Apple's built-in AI.",
-      "source": "Digital Trends",
-      "sourceUrl": "https://www.digitaltrends.com/phones/apple-healths-big-ios-27-3-redesign-skips-older-iphones-leaving-them-on-the-old-app/",
-      "category": "Tech",
-      "date": "2026-12-20T11:44:29.000Z",
-      "hot": false,
-      "officialUrl": "https://www.digitaltrends.com"
-    },
-    {
-      "id": "https://www.investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982",
-      "title": "Chinese AI hacking tool fuels surge in attacks on global banks - WSJ",
-      "summary": "",
-      "source": "Investing.com",
-      "sourceUrl": "https://www.investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982",
-      "category": "Business",
-      "date": "2026-12-20T11:01:29.000Z",
-      "hot": false,
-      "officialUrl": "https://www.investing.com"
     },
     {
       "id": "6b205602ae0255a5503b73be",
@@ -211,17 +222,6 @@
       "officialUrl": "https://www.wired.com"
     },
     {
-      "id": "https://www.digitaltrends.com/?p=6036274",
-      "title": "Apple could finally turn Siri into an on-device AI agent that handles chores privately",
-      "summary": "If you think Siri is slow whenever you give it a multi-step task, Apple may be working on a much faster approach. A Cupertino job listing for the Siri team has been spotted, and it suggests that Apple is developing on-device AI agents so tasks can be done on the device itself, such as an iPhone. According to a 9to5Mac report, the vacancy is for a Machine Learning Research Engineer for Siri Agent Modeling, who will help deploy autonomous helpers across roughly a billion users. The listing was spotted by Aaron Perris on X on December 19, and it describes daily engineering work rather than a distant lab experiment. Apple needs a candidate who can optimize large language models for agent tasks so they run smoothly within tight mobile hardware limits. In a job posting yesterday, Apple says \"We are building the next generation of agents and deploying them at the largest customer scale in the world.\" pic.twitter.com/dINtynZtuF",
-      "source": "Digital Trends",
-      "sourceUrl": "https://www.digitaltrends.com/phones/apple-could-finally-turn-siri-into-an-on-device-ai-agent-that-handles-chores-privately/",
-      "category": "Tech",
-      "date": "2026-12-20T10:29:07.000Z",
-      "hot": false,
-      "officialUrl": "https://www.digitaltrends.com"
-    },
-    {
       "id": "03UKNqsyj5VhpvWcc2RTOSa",
       "title": "$104.99 keeps your documentary watchlist streaming for life",
       "summary": "TL;DR New users have through Dec. 20 to get Curiosity Stream Standard for life for $104.99 (reg. Opens in a new window Credit: Curiosity Stream Curiosity Stream Standard Plan: Lifetime Subscription $104.99 $399.99 Save $295 Get Deal You sit down to watch one thing and spend the next 20 minutes scrolling for something worth watching. Curiosity Stream gives you a better starting point: pick something you've always wondered about.How did homes end up looking the way they do? What will the next generation of engineers build? 20 is the last day for new users to get a Curiosity Stream Standard Plan lifetime subscription for just $104.99 (reg.",
@@ -231,17 +231,6 @@
       "date": "2026-12-20T10:00:00.000Z",
       "hot": false,
       "officialUrl": "https://mashable.com"
-    },
-    {
-      "id": "https://www.digitaltrends.com/?p=6036266",
-      "title": "ChatGPT Skydive is watching your whole screen live, turning open tabs into a security trap",
-      "summary": "Letting your AI assistant do work or chores on your behalf by using your mouse and keyboard may feel exciting, only until you realize that every website treats it as if it were actually done by you. According to an Axios report, OpenAI's Skydive desktop agent creates a serious security issue because it runs directly inside your logged-in PC session. Hands-on tests conducted to send money through Bank of America, buy things on Amazon and browse New York Times articles revealed that Skydive bypassed anti-bot checks. It appeared as if the actions were done by you instead of an automated bot. This matters because Skydive went official for macOS users earlier this month, and it recently arrived for Windows and opened a free weekly holiday trial for ChatGPT Plus users. Readers should be aware that Skydive sends a live video feed of your entire desktop and microphone audio to OpenAI's cloud models so it can watch your screen in real time.",
-      "source": "Digital Trends",
-      "sourceUrl": "https://www.digitaltrends.com/computing/chatgpt-skydive-is-watching-your-whole-screen-live-leaving-zero-room-for-private-tabs/",
-      "category": "Tech",
-      "date": "2026-12-20T09:53:29.000Z",
-      "hot": false,
-      "officialUrl": "https://www.digitaltrends.com"
     },
     {
       "id": "01odxwiTd3LVTz6BQXCUxM1",
@@ -266,50 +255,6 @@
       "officialUrl": "https://mashable.com"
     },
     {
-      "id": "https://www.digitaltrends.com/?p=6036248",
-      "title": "2027 Android flagships may cost painfully more thanks to Qualcomm’s pricey Snapdragon chips",
-      "summary": "Android flagship phones have been pricier than before in 2026. Those hoping that prices would calm down in 2027 may be disappointed, according to Korean tipster Lanzuk, as Qualcomm's flagship Snapdragon processors are said to be getting even more expensive. The Snapdragon 8 Elite Gen 6 is said to cost between $280 and $320 per chip for phone makers. The fastest variant, the Snapdragon 8 Elite Extreme Gen 6, reportedly costs $320 to $350 per chip. This could significantly impact the retail prices of upcoming flagship phones. In comparison, the Snapdragon 8 Elite Gen 5 was estimated to be priced around $240 to $280, meaning the new chips cost around $40 more for phone makers.",
-      "source": "Digital Trends",
-      "sourceUrl": "https://www.digitaltrends.com/phones/2027-android-flagships-may-cost-painfully-more-thanks-to-qualcomms-pricey-new-snapdragon-chips/",
-      "category": "Tech",
-      "date": "2026-12-20T07:04:05.000Z",
-      "hot": false,
-      "officialUrl": "https://www.digitaltrends.com"
-    },
-    {
-      "id": "https://www.digitaltrends.com/?p=6036234",
-      "title": "Remember that fashion website model you were crushing on? They do not exist.",
-      "summary": "The next time you browse an online fashion store, the model showing off that jacket or dress might not exist. AI-generated models are increasingly appearing in fashion campaigns and product listings, allowing retailers to create endless variations of clothing photos without organising traditional photoshoots. Now, modelling agencies want fashion brands to stop pretending that everything shoppers see is real. Leading modelling agencies are calling for brands to clearly disclose when they use AI-generated models. Their concerns are growing as retailers turn to synthetic imagery to cut production costs, create more product content and reduce their reliance on human models, photographers and other creative professionals. A Guardian investigation found that fashion retailer ASOS had begun using AI-generated models on its website without clearly telling shoppers that the people pictured were computer-generated.",
-      "source": "Digital Trends",
-      "sourceUrl": "https://www.digitaltrends.com/computing/shoppers-are-buying-clothes-modelled-by-people-who-do-not-exist-as-online-retailers-run-to-cut-production-costs/",
-      "category": "Tech",
-      "date": "2026-12-20T01:16:27.000Z",
-      "hot": false,
-      "officialUrl": "https://www.digitaltrends.com"
-    },
-    {
-      "id": "https://www.digitaltrends.com/?p=6036224",
-      "title": "Grok Build can now build iPhone apps without you owning a Mac",
-      "summary": "Developing an iPhone app without owning a Mac has traditionally involved jumping through a few hoops. Grok Build wants to make that considerably easier. The AI coding platform has introduced macOS virtual machines for its Cloud Agents, allowing them to independently build and test Apple applications using Xcode. And the upgrades aren't limited to Apple's ecosystem, either. Each macOS Cloud Agent gets a dedicated Apple silicon virtual machine running macOS Tahoe 26, with Xcode 27.2 and the iOS Simulator preinstalled. Developers can also select from several older Xcode versions to accommodate existing projects.",
-      "source": "Digital Trends",
-      "sourceUrl": "https://www.digitaltrends.com/computing/grok-build-virtual-mac-xcode-iphone-app-development/",
-      "category": "Tech",
-      "date": "2026-12-19T21:31:31.000Z",
-      "hot": false,
-      "officialUrl": "https://www.digitaltrends.com"
-    },
-    {
-      "id": "https://www.digitaltrends.com/?p=6036208",
-      "title": "HP gives us a sneak peek at Intel and AMD’s next big laptop upgrades for CES 2027",
-      "summary": "CES 2027 is still a few weeks away, but HP apparently couldn't wait to show off some of its upcoming hardware. The company has offered an early look at its next-generation EliteBook X and ZBook Ultra laptops, featuring upcoming processors from Intel and AMD. While both chipmakers have yet to fully detail their platforms, HP's announcements offer an interesting glimpse of what professional laptops could look like in 2027. The upcoming HP EliteBook X G3i and EliteBook X Flip G3i will feature Intel Core Ultra Series 4 processors, with HP officially confirming up to 70 TOPS of dedicated NPU performance. The laptops are also expected to feature up to 64GB of LPDDR5X-9600 memory and 2TB of PCIe Gen5 SSD storage. HP EliteBook X G3i HP Both the traditional clamshell and convertible models will offer 14-inch display options, including 3K OLED panels and QHD displays with HP's Sure View privacy technology.",
-      "source": "Digital Trends",
-      "sourceUrl": "https://www.digitaltrends.com/computing/hp-elitebook-x-zbook-ultra-intel-core-ultra-series-4-amd-ryzen-ai-500/",
-      "category": "Tech",
-      "date": "2026-12-19T21:03:30.000Z",
-      "hot": false,
-      "officialUrl": "https://www.digitaltrends.com"
-    },
-    {
       "id": "https://techcrunch.com/?p=3201744",
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
@@ -332,17 +277,6 @@
       "officialUrl": "https://techcrunch.com"
     },
     {
-      "id": "https://www.digitaltrends.com/?p=6036151",
-      "title": "An insane number of cyberattacks are now hitting governments, and AI is supercharging the wave",
-      "summary": "Artificial intelligence was supposed to make everyone more productive. Unfortunately, that includes hackers. According to a new report from The Guardian, Britain is experiencing more than 100 cyberattacks every week, with 3,270 hacks reported in the first nine months of 2026. Across the globe, however, Australia is offering perhaps the clearest glimpse into what an increasingly AI-powered cybersecurity crisis could look like. More than 30 Australian businesses and organisations, alongside multiple government agencies, have been targeted in recent weeks. The list includes supermarket giant Woolworths, Australia Post, National Australia Bank, healthcare providers, and retailers.",
-      "source": "Digital Trends",
-      "sourceUrl": "https://www.digitaltrends.com/cool-tech/ai-powered-cyberattacks-governments-australia-hacking-crisis/",
-      "category": "Tech",
-      "date": "2026-12-19T19:16:16.000Z",
-      "hot": false,
-      "officialUrl": "https://www.digitaltrends.com"
-    },
-    {
       "id": "05Y5PSTSgtkbSO19F7yph85",
       "title": "Two Sony patents potentially hint at how the next PlayStation could handle lighting",
       "summary": "It might be a while before we see the next generation of PlayStation hardware, but a couple of new Sony patents might give us an idea of what to expect from a potential PlayStation 6.Japanese outlet Gamespark (cited by Kotaku) reported on the patents, which focus on rendering technology that would theoretically enable improved ray tracing. As it exists now, ray tracing on PS5 demands immense console horsepower to realistically render lights, shadows, and reflections in real-time. With the tech described in these patents, a console could do all of that while using fewer resources. SEE ALSO: PlayStation Wrap-Up 2026 has arrived. This would, of course, be achieved through AI. In the closest possible layman's terms, the AI would use machine learning to figure out how lighting is supposed to work in a scene and predict what the next frame should look like, without relying on previous data.",
@@ -354,28 +288,6 @@
       "officialUrl": "https://mashable.com"
     },
     {
-      "id": "https://www.digitaltrends.com/?p=6036131",
-      "title": "AI agents built by OpenAI are keeping its own researchers in the dark about decisions they make",
-      "summary": "Back in September, OpenAI had to call off the launch of its GPT-6.1 Astra model, among other reasons, for its tendency to mislead users about its actions. Now, the company has shed some light on what's happening at its own research labs, where researchers extensively use AI agents for developing more capable AI models. According to a new investigation by OpenAI, there are quite a few decisions that the company's Codex AI agent is making in the course of these research experiments that even the researchers themselves are unaware of. Between April and November this year, excluding large automated workflows, the number of research design decisions made by Codex went up sixteenfold, while usage of the AI tool went up eightfold. Now, an AI agent taking a call on how to visualize the results of an experiment is hardly a cause for concern. But in one instance, an AI agent got rid of all multimodal data from a dataset meant for training an AI model.",
-      "source": "Digital Trends",
-      "sourceUrl": "https://www.digitaltrends.com/computing/openai-ai-agents-keep-researchers-in-the-dark/",
-      "category": "Tech",
-      "date": "2026-12-19T18:46:03.000Z",
-      "hot": false,
-      "officialUrl": "https://www.digitaltrends.com"
-    },
-    {
-      "id": "https://www.digitaltrends.com/?p=6036121",
-      "title": "Sans AI is a new font perfectly readable to humans but makes no sense to AI scrapers",
-      "summary": "Fonts are generally designed to make things easier to read. But what if the idea was to deliberately make things harder to read, at least for machines? Australia's RMIT University, in collaboration with TBWA Australia and the Australian Writers' Guild, has introduced Sans AI, a machine-resistant font designed to protect original writing from automated AI scrapers. And the clever part is that human readers can still read the text normally. Available as a free Google Chrome extension, Sans AI works by manipulating the underlying code that represents written characters rather than drastically changing their visual appearance. When used with its custom web font, individual characters are assigned randomized codes that are rendered as the correct letters on screen.",
-      "source": "Digital Trends",
-      "sourceUrl": "https://www.digitaltrends.com/cool-tech/sans-ai-font-rmit-university-ai-scraping/",
-      "category": "Tech",
-      "date": "2026-12-19T18:30:03.000Z",
-      "hot": false,
-      "officialUrl": "https://www.digitaltrends.com"
-    },
-    {
       "id": "108574608",
       "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
       "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
@@ -385,17 +297,6 @@
       "date": "2026-12-19T18:19:58.000Z",
       "hot": false,
       "officialUrl": "https://www.cnbc.com"
-    },
-    {
-      "id": "https://www.digitaltrends.com/?p=6035766",
-      "title": "The Year AI Became Unavoidable & Dystopian: 2026 Technology in Review",
-      "summary": "You could have spent the entirety of 2026 without typing a single prompt into ChatGPT, and artificial intelligence would still have been a significant part of your year. It might have had something to do with the price of your new laptop, the results you got when looking up a recipe, or the fact that you now occasionally find yourself inspecting somebody's fingers in a perfectly innocuous video. For much of the generative AI boom, I thought of adoption in terms of how many people were using these tools. That measurement tells us very little about how AI has affected everybody else. Amazon One of the most notable tech trends of the year was talking to your computer. Sadly, I got addicted to the convenience.",
-      "source": "Digital Trends",
-      "sourceUrl": "https://www.digitaltrends.com/computing/the-year-ai-became-unavoidable-2026-technology-in-review/",
-      "category": "Tech",
-      "date": "2026-12-19T17:00:00.000Z",
-      "hot": false,
-      "officialUrl": "https://www.digitaltrends.com"
     },
     {
       "id": "https://www.macrumors.com/2026/12/19/amazons-super-saturday-sale/",
@@ -609,7 +510,7 @@
     {
       "id": "https://decrypt.co/?p=385400",
       "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00021%YesNo↑ 55,00019%YesNo↓ 35,0006%YesNo↑ 60,0005%YesNo↑ 65,0002%YesNo+48 more outcomes+47 more outcomesView marketMarkets via Jupiter.",
+      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00025%YesNo↑ 55,00014%YesNo↓ 35,0007%YesNo↑ 60,0004%YesNo↓ 30,0003%YesNo+48 more outcomes+47 more outcomesView marketMarkets via Jupiter.",
       "source": "Decrypt AI",
       "sourceUrl": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
       "category": "Tech",
@@ -674,7 +575,7 @@
     {
       "id": "https://decrypt.co/?p=385392",
       "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00022%YesNo↑ 55,00019%YesNo↓ 35,0006%YesNo↑ 60,0005%YesNo↑ 65,0002%YesNo+48 more outcomes+47 more outcomesView marketMarkets via Jupiter.",
+      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00025%YesNo↑ 55,00014%YesNo↓ 35,0007%YesNo↑ 60,0004%YesNo↓ 30,0003%YesNo+48 more outcomes+47 more outcomesView marketMarkets via Jupiter.",
       "source": "Decrypt AI",
       "sourceUrl": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
       "category": "Tech",
@@ -707,7 +608,7 @@
     {
       "id": "https://decrypt.co/?p=385389",
       "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-      "summary": "Predict·FinanceWhat will Coinbase Global, Inc. (COIN) hit in December 2026?↑ $9576%YesNo↓ $9055%YesNo↓ $8053%YesNo↓ $8550%YesNo↑ $10049%YesNo+33 more outcomes+32 more outcomesView marketMarkets via Jupiter.",
+      "summary": "Predict·FinanceWhat will Coinbase Global, Inc. (COIN) hit in December 2026?↑ $9576%YesNo↓ $9054%YesNo↑ $10041%YesNo↑ $10528%YesNo↓ $8526%YesNo+33 more outcomes+32 more outcomesView marketMarkets via Jupiter.",
       "source": "Decrypt AI",
       "sourceUrl": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
       "category": "Tech",
@@ -883,7 +784,7 @@
     {
       "id": "https://decrypt.co/?p=385371",
       "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00022%YesNo↑ 55,00019%YesNo↓ 35,0006%YesNo↑ 60,0005%YesNo↑ 65,0002%YesNo+48 more outcomes+47 more outcomesView marketMarkets via Jupiter.",
+      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00025%YesNo↑ 55,00014%YesNo↓ 35,0007%YesNo↑ 60,0004%YesNo↓ 30,0003%YesNo+48 more outcomes+47 more outcomesView marketMarkets via Jupiter.",
       "source": "Decrypt AI",
       "sourceUrl": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
       "category": "Tech",
@@ -916,7 +817,7 @@
     {
       "id": "https://decrypt.co/?p=385365",
       "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-      "summary": "Predict·CryptoWhat price will Bitcoin hit in December?↑ 47,50090%YesNo↓ 45,00072%YesNo↑ 50,00056%YesNo↓ 42,50040%YesNo↑ 52,50032%YesNo+43 more outcomes+42 more outcomesView marketMarkets via Jupiter.",
+      "summary": "Predict·CryptoWhat price will Bitcoin hit in December?↓ 45,00081%YesNo↑ 47,50080%YesNo↓ 42,50048%YesNo↑ 50,00046%YesNo↓ 40,00026%YesNo+43 more outcomes+42 more outcomesView marketMarkets via Jupiter.",
       "source": "Decrypt AI",
       "sourceUrl": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
       "category": "Tech",
@@ -970,7 +871,7 @@
     {
       "id": "https://decrypt.co/?p=385362",
       "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00021%YesNo↑ 55,00019%YesNo↓ 35,0006%YesNo↑ 60,0005%YesNo↑ 65,0002%YesNo+48 more outcomes+47 more outcomesView marketMarkets via Jupiter.",
+      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00025%YesNo↑ 55,00014%YesNo↓ 35,0007%YesNo↑ 60,0004%YesNo↓ 30,0003%YesNo+48 more outcomes+47 more outcomesView marketMarkets via Jupiter.",
       "source": "Decrypt AI",
       "sourceUrl": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
       "category": "Tech",
@@ -1036,7 +937,7 @@
     {
       "id": "https://decrypt.co/?p=385359",
       "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
-      "summary": "Predict·TechJensen Huang out as NVIDIA CEO again by..?December 31, 202735%YesNoJune 30, 202728%YesNoMarch 31, 202721%YesNoDecember 31, 20262%YesNoView marketMarkets via Jupiter.",
+      "summary": "Predict·TechJensen Huang out as NVIDIA CEO again by..?December 31, 202738%YesNoJune 30, 202727%YesNoMarch 31, 202719%YesNoDecember 31, 20262%YesNoView marketMarkets via Jupiter.",
       "source": "Decrypt AI",
       "sourceUrl": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
       "category": "Tech",
@@ -1178,28 +1079,12 @@
     {
       "id": "https://youtu.be/shv234jzvXY?utm_source=futuretools.io&utm_medium=newspage",
       "title": "The Entire AI News Picture For This Week - Full Breakdown",
-      "summary": "Watch Matt Wolfe's latest YouTube video where he breaks down all of the most important AI news from the past week.",
+      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
       "source": "FutureTools News",
       "sourceUrl": "https://youtu.be/shv234jzvXY?utm_source=futuretools.io&utm_medium=newspage",
       "category": "Curation",
       "date": "2026-12-18T00:00:00.000Z",
       "hot": true
-    },
-    {
-      "id": "https://openai.com/index/introducing-gpt-live-1-2/?utm_source=futuretools.io&utm_medium=newspage",
-      "title": "OpenAI Launches GPT-Live-1.2 With Full-Duplex Video for ChatGPT and API",
-      "summary": "A new voice model that can listen, speak, and see—all at the same time ShareNative full-duplex videoNative full-duplex videoImproved intelligence and naturalnessEvaluationsShow ChatGPT what you seeBuild audio-visual agents with the OpenAI APIBuilding on our commitment to empower everyoneSafetyAvailability & limitationsWe’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video. With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models. Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text. For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad. You’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you.",
-      "source": "FutureTools News",
-      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2/?utm_source=futuretools.io&utm_medium=newspage",
-      "category": "Curation",
-      "date": "2026-12-18T00:00:00.000Z",
-      "hot": false,
-      "relatedCoverage": [
-        {
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2"
-        }
-      ]
     },
     {
       "id": "https://openai.com/index/how-we-built-intelligent-ui/?utm_source=futuretools.io&utm_medium=newspage",
@@ -1226,6 +1111,22 @@
       "category": "Curation",
       "date": "2026-12-18T00:00:00.000Z",
       "hot": false
+    },
+    {
+      "id": "https://openai.com/index/introducing-gpt-live-1-2/?utm_source=futuretools.io&utm_medium=newspage",
+      "title": "OpenAI Launches GPT-Live-1.2 With Full-Duplex Video for ChatGPT and API",
+      "summary": "A new voice model that can listen, speak, and see—all at the same time ShareNative full-duplex videoNative full-duplex videoImproved intelligence and naturalnessEvaluationsShow ChatGPT what you seeBuild audio-visual agents with the OpenAI APIBuilding on our commitment to empower everyoneSafetyAvailability & limitationsWe’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video. With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models. Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text. For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad. You’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you.",
+      "source": "FutureTools News",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2/?utm_source=futuretools.io&utm_medium=newspage",
+      "category": "Curation",
+      "date": "2026-12-18T00:00:00.000Z",
+      "hot": false,
+      "relatedCoverage": [
+        {
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        }
+      ]
     },
     {
       "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?utm_source=futuretools.io&utm_medium=newspage",
@@ -1256,7 +1157,7 @@
     {
       "id": "https://decrypt.co/?p=385337",
       "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00021%YesNo↑ 55,00019%YesNo↓ 35,0006%YesNo↑ 60,0005%YesNo↑ 65,0002%YesNo+48 more outcomes+47 more outcomesView marketMarkets via Jupiter.",
+      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00025%YesNo↑ 55,00014%YesNo↓ 35,0007%YesNo↑ 60,0004%YesNo↓ 30,0003%YesNo+48 more outcomes+47 more outcomesView marketMarkets via Jupiter.",
       "source": "Decrypt AI",
       "sourceUrl": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
       "category": "Tech",
@@ -1267,7 +1168,7 @@
     {
       "id": "https://decrypt.co/?p=385348",
       "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00021%YesNo↑ 55,00019%YesNo↓ 35,0006%YesNo↑ 60,0005%YesNo↑ 65,0002%YesNo+48 more outcomes+47 more outcomesView marketMarkets via Jupiter.",
+      "summary": "Predict·CryptoWhat price will Bitcoin hit in 2026?↓ 40,00025%YesNo↑ 55,00014%YesNo↓ 35,0007%YesNo↑ 60,0004%YesNo↓ 30,0003%YesNo+48 more outcomes+47 more outcomesView marketMarkets via Jupiter.",
       "source": "Decrypt AI",
       "sourceUrl": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
       "category": "Tech",
@@ -1416,17 +1317,6 @@
       "date": "2026-12-17T19:55:52.000Z",
       "hot": false,
       "officialUrl": "https://www.techrepublic.com"
-    },
-    {
-      "id": "https://techcrunch.com/?p=3200578",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "category": "Business",
-      "date": "2026-12-17T19:55:41.000Z",
-      "hot": false,
-      "officialUrl": "https://techcrunch.com"
     },
     {
       "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -1721,26 +1611,6 @@
       "hot": false
     },
     {
-      "id": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards?utm_source=futuretools.io&utm_medium=newspage",
-      "title": "Anthropic Launches Claude Enterprise Frontier Safeguards ZDR Public Beta for Businesses",
-      "summary": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customersCategory Product updatesProduct Claude PlatformDate December 17, 2026Reading time 2 minShareCopy linkCompanies building products on Claude can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards (EFS), available today in public beta. Your customers can get access to our most capable models, like Claude Fable 5.2, in your products with ZDR and automated safety monitoring to help detect sophisticated misuse. We've been developing EFS with over 100 customers, including a quarter of the Fortune 100. Previously, EFS ZDR only covered a company's internal use of Claude. Customers like Blitzy, Grok Build, and Harvey have been working to bring it to their customers in private beta. Now you can offer it to your customers in the products you build on the Claude Platform, whether that's a coding agent, an analytics tool, a contract review tool for legal teams, or a research tool for financial teams.",
-      "source": "FutureTools News",
-      "sourceUrl": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards?utm_source=futuretools.io&utm_medium=newspage",
-      "category": "Curation",
-      "date": "2026-12-17T00:00:00.000Z",
-      "hot": false
-    },
-    {
-      "id": "https://lovable.dev/mobile-apps?utm_source=futuretools.io&utm_medium=newspage",
-      "title": "Lovable Launches AI-Powered Mobile App Builder With App Store Submission Support",
-      "summary": "Build native iOS and Android apps by chatting with Lovable, then publish them to the App Store and Google Play.",
-      "source": "FutureTools News",
-      "sourceUrl": "https://lovable.dev/mobile-apps?utm_source=futuretools.io&utm_medium=newspage",
-      "category": "Curation",
-      "date": "2026-12-17T00:00:00.000Z",
-      "hot": false
-    },
-    {
       "id": "https://claude.com/resources/articles/talk-instead-of-type?utm_source=futuretools.io&utm_medium=newspage",
       "title": "Claude adds voice dictation in 60 languages, live translation, and quick write to desktop app",
       "summary": "Talk instead of type with Claude in more apps and languagesDictate in almost any app on your computer, have Claude help you write, and translate conversations out loud. Category Product updatesProduct Claude appsDate December 17, 2026Reading time 4 minShareCopy linkContents Today, we’re launching quick write in beta in the Claude desktop app. You can use it to talk instead of type in almost any app or website on your computer, or to have Claude write or edit something for you. We’re also launching live translation in beta, which translates out loud between you and someone who speaks another language, and adding more languages to voice mode and dictation. These updates join voice conversations in Claude Code (opens in new tab), which we launched in beta on web and desktop earlier this week.",
@@ -1757,11 +1627,31 @@
       ]
     },
     {
+      "id": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards?utm_source=futuretools.io&utm_medium=newspage",
+      "title": "Anthropic Launches Claude Enterprise Frontier Safeguards ZDR Public Beta for Businesses",
+      "summary": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customersCategory Product updatesProduct Claude PlatformDate December 17, 2026Reading time 2 minShareCopy linkCompanies building products on Claude can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards (EFS), available today in public beta. Your customers can get access to our most capable models, like Claude Fable 5.2, in your products with ZDR and automated safety monitoring to help detect sophisticated misuse. We've been developing EFS with over 100 customers, including a quarter of the Fortune 100. Previously, EFS ZDR only covered a company's internal use of Claude. Customers like Blitzy, Grok Build, and Harvey have been working to bring it to their customers in private beta. Now you can offer it to your customers in the products you build on the Claude Platform, whether that's a coding agent, an analytics tool, a contract review tool for legal teams, or a research tool for financial teams.",
+      "source": "FutureTools News",
+      "sourceUrl": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards?utm_source=futuretools.io&utm_medium=newspage",
+      "category": "Curation",
+      "date": "2026-12-17T00:00:00.000Z",
+      "hot": false
+    },
+    {
       "id": "https://thinkingmachines.ai/news/inkling-interaction/?utm_source=futuretools.io&utm_medium=newspage",
       "title": "Inkling Interaction Launches: Full-Duplex AI Model for Real-Time Voice, Video & Screen",
       "summary": "In May, we shared a research preview of interaction models, built on a simple idea: interactivity should be part of the model itself rather than external scaffolding. Interaction models let us collaborate with AI the way we naturally collaborate with each other: through any modality and in real time. Since the preview, we’ve been glad to see others exploring similar ideas, and we’ve pushed the idea further ourselves, letting the model act as a natural real-time interface connecting users with what their computer or other models can do for them. Today we’re excited to make Inkling Interaction available to try, so that you can experience it, too. We focused on two things at the heart of any collaboration. The first is intelligence in the interaction itself: the model is always on and follows what you’re seeing, saying, and doing, which gives it the context to anticipate, interject, or stay quiet, as appropriate.",
       "source": "FutureTools News",
       "sourceUrl": "https://thinkingmachines.ai/news/inkling-interaction/?utm_source=futuretools.io&utm_medium=newspage",
+      "category": "Curation",
+      "date": "2026-12-17T00:00:00.000Z",
+      "hot": false
+    },
+    {
+      "id": "https://lovable.dev/mobile-apps?utm_source=futuretools.io&utm_medium=newspage",
+      "title": "Lovable Launches AI-Powered Mobile App Builder With App Store Submission Support",
+      "summary": "Build native iOS and Android apps by chatting with Lovable, then publish them to the App Store and Google Play.",
+      "source": "FutureTools News",
+      "sourceUrl": "https://lovable.dev/mobile-apps?utm_source=futuretools.io&utm_medium=newspage",
       "category": "Curation",
       "date": "2026-12-17T00:00:00.000Z",
       "hot": false
@@ -1787,21 +1677,21 @@
       "hot": false
     },
     {
-      "id": "https://www.anthropic.com/conjectures?utm_source=futuretools.io&utm_medium=newspage",
-      "title": "Anthropic Launches Claude Conjectures: $100M Grants for AI-Discovered Biology Leads",
-      "summary": "Claude ConjecturesOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them. 01IntroductionPublishedDec 17, 2026CategoryAnnouncementsTeamScienceTopicsDiscoveryLife sciencesFundingOpen sourceSee more..01Introduction02Making conjectures with Claude03Conjectures across the tree of life04Working with the scientific community05How to applyOver the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries. The agents analyzed publicly available genomics data, using existing techniques and new ones developed with our team. We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research.",
-      "source": "FutureTools News",
-      "sourceUrl": "https://www.anthropic.com/conjectures?utm_source=futuretools.io&utm_medium=newspage",
-      "category": "Curation",
-      "date": "2026-12-17T00:00:00.000Z",
-      "hot": false
-    },
-    {
       "id": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/?utm_source=futuretools.io&utm_medium=newspage",
       "title": "Google.org & DeepMind Launch Fund to Help Scientists Validate AI-Generated Hypotheses",
       "summary": "Google.org and Google DeepMind are pairing frontier AI agents with funding to support nine research teams turning bold ideas into real-world scientific discoveries. Director, Scientific Progress, Google.org We're launching a new Google.org research activation fund to provide funding, compute resources, and access to advanced AI models to nine scientific organizations. This support helps researchers physically test and validate AI-generated hypotheses faster, accelerating discoveries in cancer treatment, crop disease prevention, and rare illnesses. Visit Google.org to  about the selected projects and how these teams are advancing global health and sustainability. We're launching a new fund through Google.org to provide scientists with money, computing power, and AI tools to run real laboratory tests.",
       "source": "FutureTools News",
       "sourceUrl": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/?utm_source=futuretools.io&utm_medium=newspage",
+      "category": "Curation",
+      "date": "2026-12-17T00:00:00.000Z",
+      "hot": false
+    },
+    {
+      "id": "https://www.anthropic.com/conjectures?utm_source=futuretools.io&utm_medium=newspage",
+      "title": "Anthropic Launches Claude Conjectures: $100M Grants for AI-Discovered Biology Leads",
+      "summary": "Claude ConjecturesOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them. 01IntroductionPublishedDec 17, 2026CategoryAnnouncementsTeamScienceTopicsDiscoveryLife sciencesFundingOpen sourceSee more..01Introduction02Making conjectures with Claude03Conjectures across the tree of life04Working with the scientific community05How to applyOver the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries. The agents analyzed publicly available genomics data, using existing techniques and new ones developed with our team. We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research.",
+      "source": "FutureTools News",
+      "sourceUrl": "https://www.anthropic.com/conjectures?utm_source=futuretools.io&utm_medium=newspage",
       "category": "Curation",
       "date": "2026-12-17T00:00:00.000Z",
       "hot": false
@@ -2178,17 +2068,6 @@
       "category": "Curation",
       "date": "2026-12-16T00:00:00.000Z",
       "hot": false
-    },
-    {
-      "id": "000001a2-7b57-d913-afb3-7bff595b0005",
-      "title": "Warner, Rounds seek AI expertise for Commerce",
-      "summary": "The legislation would allow NIST to enter into temporary agreements with outside employees to help evaluate and test AI models.",
-      "source": "Politico Tech",
-      "sourceUrl": "https://www.politico.com/live-updates/2026/12/15/congress/ai-bill-nist-expertise-01211911",
-      "category": "Industry",
-      "date": "2026-12-15T20:20:41.000Z",
-      "hot": false,
-      "officialUrl": "https://rss.politico.com"
     }
   ]
 }
