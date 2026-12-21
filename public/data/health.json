@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-21T01:46:45.084Z",
+  "lastRun": "2026-12-21T07:13:18.776Z",
   "sources": [
     {
       "name": "NVIDIA Blog",
@@ -13,18 +13,18 @@
       "items": 0,
       "status": "error",
       "error": "fetch failed",
-      "failStreak": 8,
-      "emptyStreak": 8
+      "failStreak": 9,
+      "emptyStreak": 9
     },
     {
-      "name": "Hugging Face Blog",
+      "name": "Google AI Blog",
       "items": 15,
       "status": "ok",
       "failStreak": 0,
       "emptyStreak": 0
     },
     {
-      "name": "Google AI Blog",
+      "name": "Hugging Face Blog",
       "items": 15,
       "status": "ok",
       "failStreak": 0,
@@ -49,25 +49,25 @@
       "items": 0,
       "status": "empty",
       "failStreak": 0,
-      "emptyStreak": 1698
+      "emptyStreak": 1699
     },
     {
       "name": "Perplexity Hub",
       "items": 0,
       "status": "empty",
       "failStreak": 0,
-      "emptyStreak": 1698
+      "emptyStreak": 1699
     },
     {
-      "name": "Anthropic News",
-      "items": 1,
+      "name": "Cohere Blog",
+      "items": 5,
       "status": "ok",
       "failStreak": 0,
       "emptyStreak": 0
     },
     {
-      "name": "Cohere Blog",
-      "items": 5,
+      "name": "Anthropic News",
+      "items": 1,
       "status": "ok",
       "failStreak": 0,
       "emptyStreak": 0
@@ -91,8 +91,8 @@
       "items": 0,
       "status": "error",
       "error": "HTTP 429",
-      "failStreak": 598,
-      "emptyStreak": 598
+      "failStreak": 599,
+      "emptyStreak": 599
     },
     {
       "name": "MIT Technology Review AI",
@@ -127,7 +127,7 @@
       "items": 0,
       "status": "empty",
       "failStreak": 0,
-      "emptyStreak": 101
+      "emptyStreak": 102
     },
     {
       "name": "Mashable Tech",
@@ -158,13 +158,6 @@
       "emptyStreak": 0
     },
     {
-      "name": "Decrypt AI",
-      "items": 12,
-      "status": "ok",
-      "failStreak": 0,
-      "emptyStreak": 0
-    },
-    {
       "name": "CNBC Tech",
       "items": 13,
       "status": "ok",
@@ -172,16 +165,22 @@
       "emptyStreak": 0
     },
     {
-      "name": "Digital Trends",
-      "items": 0,
-      "status": "error",
-      "error": "HTTP 403",
-      "failStreak": 2,
-      "emptyStreak": 2
+      "name": "Decrypt AI",
+      "items": 12,
+      "status": "ok",
+      "failStreak": 0,
+      "emptyStreak": 0
     },
     {
       "name": "MIT News ML",
       "items": 14,
+      "status": "ok",
+      "failStreak": 0,
+      "emptyStreak": 0
+    },
+    {
+      "name": "Investing.com",
+      "items": 3,
       "status": "ok",
       "failStreak": 0,
       "emptyStreak": 0
@@ -194,15 +193,8 @@
       "emptyStreak": 0
     },
     {
-      "name": "Investing.com",
-      "items": 6,
-      "status": "ok",
-      "failStreak": 0,
-      "emptyStreak": 0
-    },
-    {
-      "name": "Politico Tech",
-      "items": 11,
+      "name": "Digital Trends",
+      "items": 12,
       "status": "ok",
       "failStreak": 0,
       "emptyStreak": 0
@@ -215,18 +207,25 @@
       "emptyStreak": 0
     },
     {
-      "name": "Leonardo AI Blog",
-      "items": 0,
-      "status": "empty",
+      "name": "Politico Tech",
+      "items": 11,
+      "status": "ok",
       "failStreak": 0,
-      "emptyStreak": 1698
+      "emptyStreak": 0
     },
     {
       "name": "LangChain Blog",
       "items": 0,
       "status": "empty",
       "failStreak": 0,
-      "emptyStreak": 30
+      "emptyStreak": 31
+    },
+    {
+      "name": "Leonardo AI Blog",
+      "items": 0,
+      "status": "empty",
+      "failStreak": 0,
+      "emptyStreak": 1699
     },
     {
       "name": "LlamaIndex Blog",
@@ -257,18 +256,18 @@
       "emptyStreak": 0
     },
     {
-      "name": "Runway Blog",
-      "items": 0,
-      "status": "empty",
-      "failStreak": 0,
-      "emptyStreak": 1698
-    },
-    {
       "name": "Bing Search Blog",
       "items": 0,
       "status": "empty",
       "failStreak": 0,
-      "emptyStreak": 1698
+      "emptyStreak": 1699
+    },
+    {
+      "name": "Runway Blog",
+      "items": 0,
+      "status": "empty",
+      "failStreak": 0,
+      "emptyStreak": 1699
     },
     {
       "name": "X / Twitter (Top AI Voices)",
