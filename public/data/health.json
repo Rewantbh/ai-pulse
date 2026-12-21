@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-21T08:15:19.677Z",
+  "lastRun": "2026-12-21T18:04:46.700Z",
   "sources": [
     {
       "name": "NVIDIA Blog",
@@ -13,18 +13,11 @@
       "items": 0,
       "status": "error",
       "error": "fetch failed",
-      "failStreak": 10,
-      "emptyStreak": 10
+      "failStreak": 11,
+      "emptyStreak": 11
     },
     {
       "name": "Hugging Face Blog",
-      "items": 15,
-      "status": "ok",
-      "failStreak": 0,
-      "emptyStreak": 0
-    },
-    {
-      "name": "OpenAI News",
       "items": 15,
       "status": "ok",
       "failStreak": 0,
@@ -45,25 +38,25 @@
       "emptyStreak": 0
     },
     {
-      "name": "Perplexity Hub",
-      "items": 0,
-      "status": "empty",
+      "name": "OpenAI News",
+      "items": 15,
+      "status": "ok",
       "failStreak": 0,
-      "emptyStreak": 1700
+      "emptyStreak": 0
     },
     {
       "name": "Meta AI Blog",
       "items": 0,
       "status": "empty",
       "failStreak": 0,
-      "emptyStreak": 1700
+      "emptyStreak": 1701
     },
     {
-      "name": "Anthropic News",
-      "items": 1,
-      "status": "ok",
+      "name": "Perplexity Hub",
+      "items": 0,
+      "status": "empty",
       "failStreak": 0,
-      "emptyStreak": 0
+      "emptyStreak": 1701
     },
     {
       "name": "Cohere Blog",
@@ -74,6 +67,13 @@
     },
     {
       "name": "Suno Blog",
+      "items": 3,
+      "status": "ok",
+      "failStreak": 0,
+      "emptyStreak": 0
+    },
+    {
+      "name": "Anthropic News",
       "items": 2,
       "status": "ok",
       "failStreak": 0,
@@ -87,19 +87,19 @@
       "emptyStreak": 0
     },
     {
-      "name": "VentureBeat AI",
-      "items": 0,
-      "status": "error",
-      "error": "HTTP 429",
-      "failStreak": 600,
-      "emptyStreak": 600
-    },
-    {
       "name": "MIT Technology Review AI",
       "items": 10,
       "status": "ok",
       "failStreak": 0,
       "emptyStreak": 0
+    },
+    {
+      "name": "VentureBeat AI",
+      "items": 0,
+      "status": "error",
+      "error": "HTTP 429",
+      "failStreak": 601,
+      "emptyStreak": 601
     },
     {
       "name": "The Verge AI",
@@ -117,7 +117,7 @@
     },
     {
       "name": "Wired AI",
-      "items": 9,
+      "items": 8,
       "status": "ok",
       "failStreak": 0,
       "emptyStreak": 0
@@ -127,7 +127,7 @@
       "items": 0,
       "status": "empty",
       "failStreak": 0,
-      "emptyStreak": 103
+      "emptyStreak": 104
     },
     {
       "name": "Mashable Tech",
@@ -138,14 +138,7 @@
     },
     {
       "name": "Engadget AI",
-      "items": 6,
-      "status": "ok",
-      "failStreak": 0,
-      "emptyStreak": 0
-    },
-    {
-      "name": "TechRepublic AI",
-      "items": 15,
+      "items": 8,
       "status": "ok",
       "failStreak": 0,
       "emptyStreak": 0
@@ -159,7 +152,14 @@
     },
     {
       "name": "Decrypt AI",
-      "items": 12,
+      "items": 9,
+      "status": "ok",
+      "failStreak": 0,
+      "emptyStreak": 0
+    },
+    {
+      "name": "TechRepublic AI",
+      "items": 15,
       "status": "ok",
       "failStreak": 0,
       "emptyStreak": 0
@@ -172,14 +172,6 @@
       "emptyStreak": 0
     },
     {
-      "name": "Digital Trends",
-      "items": 0,
-      "status": "error",
-      "error": "HTTP 403",
-      "failStreak": 1,
-      "emptyStreak": 1
-    },
-    {
       "name": "MIT News ML",
       "items": 14,
       "status": "ok",
@@ -187,15 +179,22 @@
       "emptyStreak": 0
     },
     {
-      "name": "MacRumors",
-      "items": 14,
+      "name": "Investing.com",
+      "items": 3,
       "status": "ok",
       "failStreak": 0,
       "emptyStreak": 0
     },
     {
-      "name": "Investing.com",
-      "items": 4,
+      "name": "Digital Trends",
+      "items": 6,
+      "status": "ok",
+      "failStreak": 0,
+      "emptyStreak": 0
+    },
+    {
+      "name": "MacRumors",
+      "items": 13,
       "status": "ok",
       "failStreak": 0,
       "emptyStreak": 0
@@ -219,7 +218,14 @@
       "items": 0,
       "status": "empty",
       "failStreak": 0,
-      "emptyStreak": 1700
+      "emptyStreak": 1701
+    },
+    {
+      "name": "LangChain Blog",
+      "items": 0,
+      "status": "empty",
+      "failStreak": 0,
+      "emptyStreak": 33
     },
     {
       "name": "LlamaIndex Blog",
@@ -227,13 +233,6 @@
       "status": "ok",
       "failStreak": 0,
       "emptyStreak": 0
-    },
-    {
-      "name": "LangChain Blog",
-      "items": 0,
-      "status": "empty",
-      "failStreak": 0,
-      "emptyStreak": 32
     },
     {
       "name": "AI Weekly",
@@ -251,24 +250,24 @@
     },
     {
       "name": "FutureTools News",
-      "items": 18,
+      "items": 20,
       "status": "ok",
       "failStreak": 0,
       "emptyStreak": 0
-    },
-    {
-      "name": "Runway Blog",
-      "items": 0,
-      "status": "empty",
-      "failStreak": 0,
-      "emptyStreak": 1700
     },
     {
       "name": "Bing Search Blog",
       "items": 0,
       "status": "empty",
       "failStreak": 0,
-      "emptyStreak": 1700
+      "emptyStreak": 1701
+    },
+    {
+      "name": "Runway Blog",
+      "items": 0,
+      "status": "empty",
+      "failStreak": 0,
+      "emptyStreak": 1701
     },
     {
       "name": "X / Twitter (Top AI Voices)",
